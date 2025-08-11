@@ -80,7 +80,6 @@ celerybeat-schedule
 .sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -110,7 +109,6 @@ dmypy.json
 .gitmodules
 
 # VS Code
-.vscode/
 
 # Editor config
 .editorconfig
@@ -139,3 +137,5 @@ dmypy.json
 *.swp
 *.swo
 *.
+config.bat
+node_modules
